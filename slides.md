@@ -44,11 +44,12 @@ duration: 10min
 ██║╚██╔╝██║██╔══██║██║╚██╗██║██║   ██║██╔══██║██║     ██║   ██║██╔══██╗██╔══╝  
 ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝██║  ██║███████╗╚██████╔╝██║  ██║███████╗
 ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝</pre>
-  <div class="font-mono text-[0.88rem] leading-[1.95] text-gray-300">
+  <div class="font-mono text-[0.88rem] leading-[1.7] text-gray-300">
     <div><span class="text-green-400">●</span> mangalore.service <span class="text-gray-500">— community meetup</span></div>
     <div class="grid grid-cols-[6rem_1fr]">
       <span class="text-amber-300">Active:</span><span><span class="text-green-400">active (running)</span> since Mar 2024 — every two months</span>
-      <span class="text-amber-300">Trigger:</span><span>16–17 Jan 2027 — <span class="text-gray-100">MangaloreFOSS 2.0</span>, NITK Surathkal</span>
+      <span class="text-amber-300">Trigger:</span><span><span class="-ml-2 px-2 py-0.5 rounded bg-green-400/15 text-green-300 font-semibold">19 Dec 2026 — December FOSS Activity, Infosys, Mangalore</span></span>
+      <span></span><span>16–17 Jan 2027 — <span class="text-gray-100">MangaloreFOSS 2.0</span>, NITK Surathkal</span>
     </div>
     <div class="text-gray-500 mt-3">
       <div>Oct 25&nbsp; mangalore[1]: October FOSS Activity — wrkwrk, Udupi</div>
@@ -82,7 +83,8 @@ duration: 10min
 - 26 City Chapters & 50+ FOSS Clubs
 - Events & Job Portal
 - Open Source Workshops & Hackathons
-- **IndiaFOSS Conference:** 2500+ Attendees
+- **IndiaFOSS:** Flagship Conference, 2500+ Attendees
+- **CityFOSS:** City Conferences, like MangaloreFOSS
 
 
 ---
@@ -104,17 +106,17 @@ duration: 10min
 # <span class="font-semibold"><span view-transition-name="foss">FOSS</span> Activities in <span view-transition-name="mangalore">Mangalore</span></span>
 
 <div class="flex justify-center">
-  <img src="/assets/meetups.png" alt="Our Meetups" class="h-80 my-8 shadow-md object-cover" />
+  <img src="/assets/meetups.png" alt="Our Meetups" class="h-[23rem] mt-4 shadow-md" />
 </div>
 
 ---
 
 # <span class="font-semibold">Promoting FOSS in colleges</span>
 
-<div class="flex justify-center gap-4">
-  <img src="/assets/yenepoya.jpg" alt="FOSS Session at Yenepoya Institute of Technology" class="h-80 my-8 rounded-xl shadow-md object-cover" />
-  <img src="/assets/yenepoya-2.jpg" alt="FOSS Session at Yenepoya Institute of Technology" class="h-80 my-8 rounded-xl shadow-md object-cover" />
-
+<div class="grid grid-cols-[2fr_1fr] grid-rows-2 gap-3 h-84 mt-8">
+  <img src="/assets/college-session.jpg" alt="Group photo after a FOSS session at a college" class="row-span-2 h-full w-full rounded-xl shadow-md object-cover" />
+  <img src="/assets/yenepoya.jpg" alt="FOSS Session at Yenepoya Institute of Technology" class="h-full w-full rounded-xl shadow-md object-cover" />
+  <img src="/assets/yenepoya-2.jpg" alt="FOSS Session at Yenepoya Institute of Technology" class="h-full w-full rounded-xl shadow-md object-cover" />
 </div>
 
 ---
@@ -140,6 +142,24 @@ duration: 10min
     <div class="text-gray-300">Fixed large JSON integers being silently rounded off before reaching the server, in both the app and the CLI.</div>
     <div class="mt-auto pt-4 font-semibold">🏅 Commendation</div>
   </div>
+</div>
+
+
+---
+
+# <span class="font-semibold flex items-center gap-2.5">Hire Me <span class="text-gray-500 font-normal text-3xl">by</span> <img src="/assets/dk24-wordmark.png" alt="DK24" class="h-8" /></span>
+
+<div class="text-left text-gray-300 mt-4">
+  An open-source hiring portal, built by the community for the community.
+</div>
+
+<img src="/assets/hire-me.png" alt="Hire Me by DK24 home page" class="block mx-auto w-[36rem] mt-5 rounded-xl border border-gray-700" />
+
+<div class="flex items-center justify-center gap-3 mt-3">
+  <span class="text-xs text-gray-500">Built by students from</span>
+  <img src="/assets/communities/cosc.jpg" alt="COSC" class="h-8 w-8 rounded-lg bg-white object-contain" />
+  <img src="/assets/communities/spectix.jpeg" alt="Sceptix" class="h-8 w-8 rounded-lg bg-white object-contain" />
+  <img src="/assets/communities/sosc.png" alt="SOSC" class="h-8 w-8 rounded-lg bg-white object-contain" />
 </div>
 
 
@@ -193,7 +213,10 @@ layout: center
   <img src="/assets/mangalorefoss-2.png" alt="MangaloreFOSS 2.0, 16-17 January 2027, NITK Surathkal" class="w-full rounded-xl" />
   <div class="flex flex-col items-center gap-3">
     <img src="/assets/mangalorefoss-rsvp-qr-tiger.png" alt="RSVP QR code for MangaloreFOSS 2.0" class="w-full rounded-xl" />
-    <div class="text-base text-gray-400">RSVP here</div>
+    <div class="text-center leading-snug">
+      <div class="text-lg font-semibold text-amber-300">Only 40 tickets left</div>
+      <div class="text-base text-gray-400">RSVP here</div>
+    </div>
   </div>
 </div>
 
